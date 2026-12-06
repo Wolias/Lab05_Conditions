@@ -1,11 +1,7 @@
-﻿Console.Write("Введите пароль: ");
-string password = Console.ReadLine();
-Console.Write("Подтвердите пароль: ");
-string confirm = Console.ReadLine();
-
-if (password == confirm) {
-    Console.WriteLine("Пароль принят");
-}
-else {
-    Console.WriteLine("Пароль не принят");
+﻿Console.Write("Введите возраст: ");
+int age = int.Parse(Console.ReadLine());
+if (age >= 18) {
+    Console.WriteLine("Доступ разрешён");
+} else {
+    Console.WriteLine("Доступ запрещён");
 }
