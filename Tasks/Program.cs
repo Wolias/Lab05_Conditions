@@ -1,7 +1,14 @@
-﻿Console.Write("Введите возраст: ");
-int age = int.Parse(Console.ReadLine());
-if (age >= 18) {
-    Console.WriteLine("Доступ разрешён");
-} else {
-    Console.WriteLine("Доступ запрещён");
+﻿Console.Write("Введите 1-е число: ");
+double a = double.Parse(Console.ReadLine());
+Console.Write("Введите 2-е число: ");
+double b = double.Parse(Console.ReadLine());
+Console.Write("Введите операцию (+, -, *, /): ");
+char op = char.Parse(Console.ReadLine());
+
+switch (op) {
+    case '+': Console.WriteLine($"{a} + {b} = {a + b}"); break;
+    case '-': Console.WriteLine($"{a} - {b} = {a - b}"); break;
+    case '*': Console.WriteLine($"{a} * {b} = {a * b}"); break;
+    case '/': Console.WriteLine($"{a} / {b} = {a / b}"); break;
+    default: Console.WriteLine("Ошибка"); break;
 }
